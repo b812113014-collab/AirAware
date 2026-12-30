@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#F0F6F5">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+        <Button android:id="@+id/back" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="@drawable/bg_secondary" android:text="返回" android:textColor="#123D42" android:textSize="15sp" android:textAllCaps="false"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_header" android:padding="20dp">
+            <TextView android:id="@+id/headline" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="關於 AirAware" android:textSize="28sp" android:textColor="#FFFFFF" android:textStyle="bold"/>
+            <TextView android:id="@+id/subhead" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="資料來源與限制" android:textSize="14sp" android:textColor="#D9F2F0" android:layout_marginTop="5dp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="16dp" android:layout_marginTop="12dp">
+            <TextView android:id="@+id/about1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="空品模型資料" android:textSize="20sp" android:textColor="#123D42" android:textStyle="bold"/>
+            <TextView android:id="@+id/about2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="使用 Open-Meteo Air Quality API 與 CAMS ENSEMBLE 模型。數值不是本機感測器或測站的直接量測，顯示的 AQI 為美國標準，並非臺灣官方指標。" android:textSize="16sp" android:textColor="#123D42" android:layout_marginTop="8dp"/>
+            <TextView android:id="@+id/about3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="連線失敗時標明離線快取及原始模型時間。第一次使用必須成功連線才能建立快取。語音功能需要支援繁體中文的語音引擎。" android:textSize="16sp" android:textColor="#123D42" android:layout_marginTop="12dp"/>
+            <Button android:id="@+id/source" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="@drawable/bg_primary" android:text="Open-Meteo API 文件" android:textColor="#FFFFFF" android:textSize="15sp" android:textAllCaps="false"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="16dp" android:layout_marginTop="12dp">
+            <TextView android:id="@+id/about4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="課程技術：Activity、ListView、SQLite。 課外延伸：Lottie、TextToSpeech。" android:textSize="16sp" android:textColor="#123D42"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

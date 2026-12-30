@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#F0F6F5">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_header" android:padding="20dp">
+            <TextView android:id="@+id/headline" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="AirAware" android:textSize="28sp" android:textColor="#FFFFFF" android:textStyle="bold"/>
+            <TextView android:id="@+id/subhead" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="空氣品質行動助手" android:textSize="14sp" android:textColor="#D9F2F0" android:layout_marginTop="5dp"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="16dp" android:layout_marginTop="12dp">
+            <TextView android:id="@+id/select_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="選擇查詢城市" android:textSize="15sp" android:textColor="#123D42" android:textStyle="bold"/>
+            <Spinner android:id="@+id/city_spinner" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="4dp"/>
+            <Button android:id="@+id/refresh" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="@drawable/bg_primary" android:text="重新查詢" android:textColor="#FFFFFF" android:textSize="15sp" android:textAllCaps="false"/>
+            <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="等待查詢" android:textSize="13sp" android:textColor="#53676A" android:layout_marginTop="8dp"/>
+            <com.airbnb.lottie.LottieAnimationView android:id="@+id/air_anim" android:layout_width="match_parent" android:layout_height="72dp" android:visibility="gone" android:contentDescription="資料載入動畫"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="16dp" android:layout_marginTop="12dp">
+            <TextView android:id="@+id/aqi_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="美國 AQI（模型估算）" android:textSize="14sp" android:textColor="#53676A"/>
+            <TextView android:id="@+id/aqi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="56sp" android:textColor="#123D42" android:textStyle="bold"/>
+            <TextView android:id="@+id/category" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="等待查詢" android:textSize="20sp" android:textColor="#53676A" android:textStyle="bold"/>
+            <TextView android:id="@+id/model_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="12sp" android:textColor="#53676A" android:layout_marginTop="6dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="16dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1" android:padding="4dp">
+                    <TextView android:id="@+id/pm25_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="PM2.5" android:textSize="13sp" android:textColor="#53676A"/>
+                    <TextView android:id="@+id/pm25" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="26sp" android:textColor="#123D42" android:textStyle="bold"/>
+                    <TextView android:id="@+id/pm25_unit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="μg/m³" android:textSize="12sp" android:textColor="#53676A"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:layout_weight="1" android:padding="4dp">
+                    <TextView android:id="@+id/pm10_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="PM10" android:textSize="13sp" android:textColor="#53676A"/>
+                    <TextView android:id="@+id/pm10" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="—" android:textSize="26sp" android:textColor="#123D42" android:textStyle="bold"/>
+                    <TextView android:id="@+id/pm10_unit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="μg/m³" android:textSize="12sp" android:textColor="#53676A"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/favorite" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="@drawable/bg_secondary" android:text="加入收藏" android:textColor="#123D42" android:textSize="15sp" android:textAllCaps="false"/>
+                <Space android:layout_width="8dp" android:layout_height="1dp"/>
+                <Button android:id="@+id/speech" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="@drawable/bg_secondary" android:text="語音朗讀" android:textColor="#123D42" android:textSize="15sp" android:textAllCaps="false"/>
+            </LinearLayout>
+            <Button android:id="@+id/forecast" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="@drawable/bg_primary" android:text="查看 12 小時預報" android:textColor="#FFFFFF" android:textSize="15sp" android:textAllCaps="false"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/open_favorites" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="@drawable/bg_secondary" android:text="我的收藏" android:textColor="#123D42" android:textSize="15sp" android:textAllCaps="false"/>
+            <Space android:layout_width="8dp" android:layout_height="1dp"/>
+            <Button android:id="@+id/open_history" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="@drawable/bg_secondary" android:text="查詢紀錄" android:textColor="#123D42" android:textSize="15sp" android:textAllCaps="false"/>
+        </LinearLayout>
+        <Button android:id="@+id/open_about" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" android:background="@drawable/bg_secondary" android:text="關於與資料來源" android:textColor="#123D42" android:textSize="15sp" android:textAllCaps="false"/>
+        <TextView android:id="@+id/credit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="資料：Open-Meteo / CAMS ENSEMBLE。模型估算並非測站實測。" android:textSize="12sp" android:textColor="#53676A" android:layout_marginTop="10dp"/>
+    </LinearLayout>
+</ScrollView>
